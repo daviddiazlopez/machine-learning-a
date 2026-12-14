@@ -52,11 +52,11 @@ Both metrics above are calculated on the original PCB concentration scale, as in
 | Assignment statement | [assignment.pdf](assignment.pdf) |
 | Submitted report | [report.pdf](report.pdf) |
 
-The original report is preserved as submitted. The regression results above follow the notebook outputs; the report contains a minor inconsistency about the scale used to compute R² for the second model.
+All regression metrics presented in this README are computed on the original target scale, consistently with the notebook implementation.
 
 ## Reproducing the experiments
 
-Install the dependencies from the [repository requirements](../requirements.txt), launch JupyterLab and run each notebook from its own directory. The private working copy contains the data files at the relative paths expected by the notebooks. The optional corrupted MNIST datasets are supplied course materials and are not used in the submitted experiments.
+Install the dependencies from the [repository requirements](../requirements.txt), launch JupyterLab and run each notebook from its own directory. The private working copy contains the data files at the relative paths expected by the notebooks. The optional corrupted MNIST datasets are supplied course materials and are not used in the submitted
 
 ## Technologies
 
