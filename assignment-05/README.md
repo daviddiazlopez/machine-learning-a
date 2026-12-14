@@ -68,8 +68,6 @@ The saved notebook shows a CPU training run with the reported average mini-batch
 | Assignment statement | [assignment.pdf](assignment.pdf) |
 | Submitted report | [report.pdf](report.pdf) |
 
-The separately supplied [logistic regression notebook](supplementary/Logistic%20Regression%20PyTorch%20Assignment.ipynb) is retained as supplementary material. It is an incomplete course template with missing PyTorch definitions and saved errors, not a completed Assignment 5 exercise.
-
 ## Reproducing the experiments
 
 Install Python dependencies (including a compatible pair of PyTorch and torchvision versions for your platform):
@@ -102,7 +100,7 @@ cd assignment-05/exercise_4_2_3
 jupyter lab
 ```
 
-Open the traffic-sign notebook and run its cells from this working directory. A CUDA-capable GPU is recommended for the full training run; CPU execution can be slow. The original source and saved outputs are preserved unchanged. The full training and test evaluation have not been rerun as part of packaging.
+Open the traffic-sign notebook and run its cells from this working directory. A CUDA-capable GPU is recommended for the full training run; CPU execution can be slow.
 
 ## Technologies
 
@@ -110,4 +108,4 @@ Python · PyTorch · torchvision · NumPy · Matplotlib · Jupyter
 
 ## Attribution
 
-Assignment statement and teaching templates: University of Copenhagen course materials (Christian Igel and co-authors). The GTSRB benchmark is described in Stallkamp et al., *Neural Networks* 32, 323–332 (2012). This private coursework archive includes original course materials and submitted work; confirm publication permissions before making it public.
+Assignment statement and teaching templates: University of Copenhagen course materials (Christian Igel and co-authors). The GTSRB benchmark is described in Stallkamp et al., *Neural Networks* 32, 323–332 (2012).
