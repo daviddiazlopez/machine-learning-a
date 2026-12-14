@@ -1,0 +1,16 @@
+# Numerical computing and visualization
+numpy
+matplotlib
+
+# Classical machine learning
+# Keep the original LogisticRegression(penalty="l2") API available.
+scikit-learn>=1.8,<1.10
+
+# Deep learning and computer vision
+# For GPU-specific builds, see https://pytorch.org/get-started/locally/
+torch
+torchvision
+
+# Notebook environment
+jupyterlab
+ipykernel
