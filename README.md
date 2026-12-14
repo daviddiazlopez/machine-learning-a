@@ -75,9 +75,3 @@ assignment-05/exercise_4_2_3/
 ```
 
 The dataset and generated checkpoint are excluded by the local `.gitignore`. The original dataset loader can also attempt to download the course archive when the data are missing.
-
-## Course context and reproducibility
-
-This is a collection of selected individual coursework from Machine Learning A, Department of Computer Science (DIKU), University of Copenhagen. Original notebooks, reports and saved outputs are preserved. Course-provided templates, assignment statements and datasets are credited to their respective authors; the individual READMEs distinguish supplied materials from the implemented work and document incomplete exercises and reproducibility limitations.
-
-**Publication note:** This collection includes course-provided materials and submitted solutions. Confirm redistribution permissions and remove student identifiers from reports before making the repository public.
