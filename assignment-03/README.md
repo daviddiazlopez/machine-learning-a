@@ -1,7 +1,7 @@
 # Assignment 3 — Optimal Classification, Logistic Regression and Sleep Staging
 
-**Course:** Machine Learning A · University of Copenhagen
-**Grade:** 99/100
+**Course:** Machine Learning A · University of Copenhagen  
+**Grade:** 100/100
 
 ## Overview
 
