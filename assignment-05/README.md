@@ -1,6 +1,7 @@
 # Assignment 5 — Statistical Learning Theory and Convolutional Neural Networks
 
 **Course:** Machine Learning A · University of Copenhagen
+**Grade:** 99/100
 
 ## Overview
 
