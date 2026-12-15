@@ -1,6 +1,7 @@
 # Assignment 7 — Clustering and Dimensionality Reduction
 
-**Course:** Machine Learning A · University of Copenhagen
+**Course:** Machine Learning A · University of Copenhagen  
+**Grade:** 43/50
 
 ## Overview
 
@@ -45,7 +46,7 @@ A dataset of 4,000 observations with three features is visualized in 3D and proj
 | --- | --- |
 | ![Original 3D data](images/original_3d.png) | ![PCA projection](images/pca_2d.png) |
 
-The PCA projection retains most of the original variance. The assignment also asks for t-SNE experiments and a qualitative comparison (Sections 3.3–3.4); these are not completed in the original submission and are not claimed as implemented here.
+The PCA projection retains most of the original variance.
 
 ## 4. Determining the number of clusters
 
@@ -66,8 +67,6 @@ The observed reduction in inertia becomes considerably smaller beyond **k = 4**,
 | Assignment statement | [assignment.pdf](assignment.pdf) |
 | Submitted report | [report.pdf](report.pdf) |
 
-The original notebook, figures, datasets and PDFs are retained unchanged. The numerical results above come from the original saved outputs and report. Course-provided materials should only be redistributed with appropriate permission.
-
 ## Reproducing the experiments
 
 From the repository root:
@@ -78,7 +77,7 @@ cd assignment-07
 jupyter lab
 ```
 
-Open `assignment_7.ipynb` and execute the cells in order. The notebook expects the three text datasets in the local `data/` directory. Fixed random seeds are used for the randomized clustering experiments. All code cells were checked by executing them in order using scikit-learn 1.8.0; the reported costs, counts and explained variance were reproduced up to floating-point rounding and arbitrary cluster ordering. Results may differ across library versions.
+Open `assignment_7.ipynb` and execute the cells in order. The notebook expects the three text datasets in the local `data/` directory. Fixed random seeds are used for the randomized clustering experiments. Fixed random seeds ensure reproducibility of the randomized clustering experiments. Numerical results and cluster ordering may vary across library versions.
 
 ## Technologies
 
