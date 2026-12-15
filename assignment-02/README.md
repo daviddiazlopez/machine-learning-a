@@ -1,6 +1,6 @@
 # Assignment 2 — Preprocessing and Concentration Inequalities
 
-**Course:** Machine Learning A · University of Copenhagen
+**Course:** Machine Learning A · University of Copenhagen  
 **Grade:** 73/75
 
 ## Overview
